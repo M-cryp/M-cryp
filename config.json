@@ -1,0 +1,141 @@
+{
+  "username": "M-cryp",
+  "name": "MO",
+  "tagline": "software engineering student · backend & security",
+  "location": "Cairo, Egypt",
+  "accent": "#e5242d",
+  "about": [
+    [
+      "HEAD -> main",
+      "learning backend architecture, databases and APIs",
+      "today"
+    ],
+    [
+      "",
+      "building a SaaS for small sellers in Egypt",
+      "this month"
+    ],
+    [
+      "",
+      "diving into ethical hacking and network security",
+      "2026"
+    ],
+    [
+      "",
+      "flight booking system: OOP + Jira workflow",
+      "2026"
+    ],
+    [
+      "",
+      "hotel management system: ERD and SQL design",
+      "2026"
+    ],
+    [
+      "",
+      "init: Software Engineering @ Ahram Canadian University",
+      "start"
+    ]
+  ],
+  "stack": [
+    [
+      "C++",
+      "#00599c"
+    ],
+    [
+      "Python",
+      "#3776ab"
+    ],
+    [
+      "Java",
+      "#ed8b00"
+    ],
+    [
+      "JavaScript",
+      "#c9b200"
+    ],
+    [
+      "HTML",
+      "#e34f26"
+    ],
+    [
+      "CSS",
+      "#1572b6"
+    ],
+    [
+      "SQL",
+      "#07405e"
+    ],
+    [
+      "Git",
+      "#f05032"
+    ],
+    [
+      "Linux",
+      "#d4a900"
+    ],
+    [
+      "Kali",
+      "#557c94"
+    ],
+    [
+      "VS Code",
+      "#0078d4"
+    ],
+    [
+      "Jira",
+      "#2684ff"
+    ]
+  ],
+  "projects": [
+    [
+      "My-Projects",
+      "Collection of my software engineering projects and coursework.",
+      [
+        "C++",
+        "OOP"
+      ]
+    ],
+    [
+      "My-Python",
+      "Python practice, scripts and experiments.",
+      [
+        "Python"
+      ]
+    ],
+    [
+      "flight-booking-system",
+      "Airline booking system with OOP, seat management and bookings.",
+      [
+        "C++",
+        "Jira"
+      ]
+    ],
+    [
+      "M-cryp",
+      "This README. Every card is an animated SVG built out of squares.",
+      [
+        "Python",
+        "SVG",
+        "Actions"
+      ]
+    ]
+  ],
+  "links": [
+    [
+      "GitHub",
+      "https://github.com/M-cryp"
+    ],
+    [
+      "LinkedIn",
+      "https://www.linkedin.com/in/mohammed-mohsen-5380b72b7/"
+    ],
+    [
+      "Portfolio",
+      "https://momohsen.netlify.app/"
+    ],
+    [
+      "Email",
+      "mailto:mohsenmohammed937@gmail.com"
+    ]
+  ]
+}
