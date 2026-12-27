@@ -22,12 +22,12 @@
     ],
     [
       "",
-      "flight booking system: OOP + Jira workflow",
+      "SkyBook, a flight booking system: FastAPI + SQLite",
       "2026"
     ],
     [
       "",
-      "hotel management system: ERD and SQL design",
+      "hotel management system: SQL, Flask and 27 queries",
       "2026"
     ],
     [
@@ -88,35 +88,37 @@
   ],
   "projects": [
     [
-      "My-Projects",
-      "Collection of my software engineering projects and coursework.",
-      [
-        "C++",
-        "OOP"
-      ]
-    ],
-    [
-      "My-Python",
-      "Python practice, scripts and experiments.",
-      [
-        "Python"
-      ]
-    ],
-    [
-      "flight-booking-system",
-      "Airline booking system with OOP, seat management and bookings.",
-      [
-        "C++",
-        "Jira"
-      ]
-    ],
-    [
-      "M-cryp",
-      "This README. Every card is an animated SVG built out of squares.",
+      "SkyBook",
+      "Flight booking system that never sells the same seat twice. Live demo online.",
       [
         "Python",
-        "SVG",
-        "Actions"
+        "FastAPI",
+        "SQLite"
+      ]
+    ],
+    [
+      "Hotel system",
+      "9 tables, 27 queries, reports and invoices. Runs in the browser.",
+      [
+        "SQL",
+        "Flask",
+        "JavaScript"
+      ]
+    ],
+    [
+      "C++ projects",
+      "Data structures and OOP programs, each with a simple interface.",
+      [
+        "C++",
+        "WebAssembly"
+      ]
+    ],
+    [
+      "3D portfolio",
+      "21 projects in a 3D hall, with demos you can open and try.",
+      [
+        "JavaScript",
+        "three.js"
       ]
     ]
   ],
@@ -131,7 +133,7 @@
     ],
     [
       "Portfolio",
-      "https://momohsen.netlify.app/"
+      "https://m-cryp.github.io/hall/"
     ],
     [
       "Email",
