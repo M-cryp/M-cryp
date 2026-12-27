@@ -107,7 +107,7 @@
     ],
     [
       "C++ projects",
-      "Data structures and OOP programs, each with a simple interface.",
+      "Eight C++ projects, each with its own site you can open.",
       [
         "C++",
         "WebAssembly"
@@ -115,7 +115,7 @@
     ],
     [
       "3D portfolio",
-      "21 projects in a 3D hall, with demos you can open and try.",
+      "20+ projects in a 3D hall, with demos you can open and try.",
       [
         "JavaScript",
         "three.js"
